@@ -31,13 +31,6 @@
     <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dazzling-BeanSoup&show_icons=true&theme=tokyonight&title_color=857DFC&icon_color=857DFC&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
     <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dazzling-BeanSoup&layout=compact&theme=tokyonight&title_color=857DFC&icon_color=857DFC&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
   </p>
-  
-  <p align="center">
-    <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=Dazzling-BeanSoup&bg_color=00000000&color=857DFC&line=857DFC&point=857DFC&area=true&hide_border=true" alt="activity graph" />
-  </p>
-
-  <p>...a sure lot of nothing.</p>
-
 </div>
 
 ---
