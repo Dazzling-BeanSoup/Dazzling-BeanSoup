@@ -1,10 +1,10 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=500&size=40&pause=1000&color=857DFC&center=true&vCenter=true&width=500&height=67&lines=Welcome+to+my+GitHub!;Dazzling-BeanSoup;Art+%2B+Code+%2B+IDK(?)" />
+  <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=500&size=40&pause=1000&color=FFB6C1&center=true&vCenter=true&width=500&height=67&lines=Welcome+to+my+GitHub!;Dazzling-BeanSoup;Art+%2B+Code+%2B+IDK(?)" />
 </h1>
 
 <div align="center">
   
-  ## ✦ Tech Stuff ✦
+  ##  Tech Stuff 
   
   <p align="center">
     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -25,16 +25,15 @@
 
 <div align="center">
 
-  ## ✦ GitHub Activity ✦
+  ##  GitHub Activity 
   
   <p align="center">
-    <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dazzling-BeanSoup&show_icons=true&theme=tokyonight&title_color=857DFC&icon_color=857DFC&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-    <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dazzling-BeanSoup&layout=compact&theme=tokyonight&title_color=857DFC&icon_color=857DFC&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+    <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=Dazzling-BeanSoup&show_icons=true&theme=tokyonight&title_color=FFC0CB&icon_color=FFC0CB&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
+    <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=Dazzling-BeanSoup&layout=compact&theme=tokyonight&title_color=FFC0CB&icon_color=FFC0CB&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
   </p>
 </div>
 
 ---
 <p align="center">
-  <i> . ݁₊ ⊹ . ݁˖ . ݁ Thanks for visiting <a href="https://github.com/Dazzling-BeanSoup">Dazzling-BeanSoup</a>! . ݁₊ ⊹ . ݁˖ . ݁</i>
+  <i>Thanks for visiting <a href="https://github.com/Dazzling-BeanSoup">Dazzling-BeanSoup</a>!</i>
 </p>
-<p align="center"> =^.,.^= </p>
