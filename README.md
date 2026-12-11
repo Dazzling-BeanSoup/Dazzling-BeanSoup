@@ -2,43 +2,9 @@
   <img src="https://readme-typing-svg.demolab.com?font=Pixelify+Sans&weight=500&size=40&pause=1000&color=857DFC&center=true&vCenter=true&width=500&height=67&lines=Welcome+to+my+GitHub!;Dazzling-BeanSoup;Art+%2B+Code+%2B+IDK(?)" />
 </h1>
 
----
-
-<div align="center">
-
-## . ݁₊ ⊹ . ݁˖ . ݁ About Me . ݁₊ ⊹ . ݁˖ . ݁
-
-I'm an artist and programmer. I'm studying AI in computer science,<br>
-and here I'll share some of my projects from school as well as my<br>
-personal ones. I also share some art and make small animations<br>
-on my social platforms!
-
-✦ Razzle Dazzle is the namesake of my website. ✦
-
-✦ I am a digital artist, traditional artist, and photographer. ✦
-
-✦ I work with Java, Python, JavaScript, HTML, CSS, and SQL. ✦
-
-✦ I've worked with FRC robotics!! ✦
-
-✦ I maintain my own personal website. ✦
-
-</div>
-
----
 <div align="center">
   
   ## ✦ Tech Stuff ✦
-  
-  <p align="center">
-    <img src="https://razzle-dazzle.neocities.org/Gifs-and-Stamps/not-a-hacker-stamp.webp" height="60">
-    <img src="https://razzle-dazzle.neocities.org/Gifs-and-Stamps/crtl-z-stamp.png" height="60">
-    <img src="https://razzle-dazzle.neocities.org/Gifs-and-Stamps/java.webp" height="60">
-    <img src="https://razzle-dazzle.neocities.org/Gifs-and-Stamps/nyan.webp" height="60">
-    <img src="https://razzle-dazzle.neocities.org/Gifs-and-Stamps/loading.gif" height="60">
-    <img src="https://razzle-dazzle.neocities.org/Gifs-and-Stamps/typos.webp" height="60">
-    <img src="https://razzle-dazzle.neocities.org/Gifs-and-Stamps/mmm...binary-stamp.webp" height="60">
-  </p>
   
   <p align="center">
     <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -52,21 +18,6 @@ on my social platforms!
     <img src="https://img.shields.io/badge/IntelliJ%20IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
     <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Slack" />
   </p>
-
-</div>
-
----
-
-<div align="center">
-
-  ## ✦ Platforms You Can Find Me On ✦
-  
-  <p align="center">
-    <a href="https://www.youtube.com/@Geotryx_Nauzelle/featured"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
-    <a href="https://razzle-dazzle.neocities.org/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  </p>
-
-  <img src="https://razzle-dazzle.neocities.org/My-Art/mouse_pfp.jpg" alt="rat" height="70" width="auto">
 
 </div>
 
